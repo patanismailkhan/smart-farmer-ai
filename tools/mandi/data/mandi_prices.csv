@@ -1,0 +1,6 @@
+market,district,state,commodity,variety,arrival_date,min_price,max_price,modal_price
+Guntur,Guntur,Andhra Pradesh,Paddy,Common,2026-12-06,2100,2400,2300
+Tenali,Guntur,Andhra Pradesh,Paddy,Common,2026-12-06,2150,2500,2400
+Bapatla,Bapatla,Andhra Pradesh,Paddy,Common,2026-12-06,2200,2450,2350
+Vijayawada,NTR,Andhra Pradesh,Paddy,Common,2026-12-06,2050,2350,2250
+Guntur,Guntur,Andhra Pradesh,Maize,Yellow,2026-12-06,1900,2200,2100

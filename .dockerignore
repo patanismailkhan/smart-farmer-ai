@@ -1,0 +1,15 @@
+.git/
+.env
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+audio_cache/
+certs/
+data/*.json
+knowledge_base/.rag_*
+logs/
+*.pptx
+.vscode/
+.idea/

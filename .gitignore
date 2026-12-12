@@ -1,0 +1,36 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+dist/
+*.egg-info/
+
+# Environments
+.env
+.venv/
+venv/
+ENV/
+
+# Testing & caches
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Runtime artifacts
+audio_cache/
+certs/
+data/*.json
+knowledge_base/.rag_*
+logs/
+*.wav
+*.mp3
+*.ogg
+*.webm
+*.mp4
+
+# IDE
+.vscode/
+.idea/

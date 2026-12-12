@@ -1,0 +1,45 @@
+market,district,latitude,longitude,location_type,settlement_type,display_name,source,verification_status
+Achanta APMC,West Godavari,16.604225,81.8069411,town_approximation,village,"Achanta, Achanta Mandal, West Godavari District, Andhra Pradesh, 534123, India",OpenStreetMap Nominatim,prototype_unverified
+Addanki APMC,Prakasam,15.8110285,79.9737896,town_approximation,town,"Addanki, Addanki Mandal, Prakasam District, Andhra Pradesh, 523201, India",OpenStreetMap Nominatim,prototype_unverified
+Amadalavalasa APMC,Srikakulam,18.4111443,83.8993345,town_approximation,town,"Amadalavalasa, Amadalavalasa Mandal, Srikakulam  District, Andhra Pradesh, 532185, India",OpenStreetMap Nominatim,prototype_unverified
+Attili APMC,West Godavari,16.6872343,81.6089988,town_approximation,village,"Attili, Attili Mandal, West Godavari District, Andhra Pradesh, 534134, India",OpenStreetMap Nominatim,prototype_unverified
+Badvel APMC,YSR Kadapa,14.7433614,79.0610394,town_approximation,town,"Badvel, Badvel Mandal, YSR  Kadapa District, Andhra Pradesh, 516227, India",OpenStreetMap Nominatim,prototype_unverified
+Bapatla APMC,Bapatla,15.9052608,80.4680501,town_approximation,town,"Bapatla, Bapatla Mandal, Bapatla District, Andhra Pradesh, 522101, India",OpenStreetMap Nominatim,prototype_unverified
+Bhimadole APMC,Eluru,16.8103306,81.2643061,town_approximation,village,"Bhimadole, Bhimadole Mandal, Eluru District, Andhra Pradesh, 534425, India",OpenStreetMap Nominatim,prototype_unverified
+Bhimavaram APMC,West Godavari,16.5427689,81.527344,town_approximation,town,"Bhimavaram, Bhimavaram Mandal, West Godavari District, Andhra Pradesh, 534201, India",OpenStreetMap Nominatim,prototype_unverified
+Durgi APMC,Palnadu,16.4232437,79.5431139,town_approximation,village,"Durgi, Durgi Mandal, Palnadu District, Andhra Pradesh, 522612, India",OpenStreetMap Nominatim,prototype_unverified
+Gannavaram APMC,Krishna,16.5407546,80.8051601,town_approximation,village,"Gannavaram, Gannavaram Mandal, Krishna District, Andhra Pradesh, 521101, India",OpenStreetMap Nominatim,prototype_unverified
+Hiramandalam APMC,Srikakulam,18.6724391,83.9498762,town_approximation,village,"Hiramandalam, Hiramandalam Mandal, Srikakulam  District, Andhra Pradesh, 532459, India",OpenStreetMap Nominatim,prototype_unverified
+Kaikaluru APMC,Eluru,16.5511918,81.213131,town_approximation,town,"Kaikaluru, Kaikalur Mandal, Eluru District, Andhra Pradesh, 521333, India",OpenStreetMap Nominatim,prototype_unverified
+Kakinada (Urban) APMC,Kakinada,16.9437385,82.2350607,town_approximation,city,"Kakinada, Kakinada Urban Mandal, Kakinada District, Andhra Pradesh, 533001, India",OpenStreetMap Nominatim,prototype_unverified
+Kalidindi APMC,Eluru,16.5038675,81.2924763,town_approximation,village,"Kalidindi, Kalidindi Mandal, Eluru District, Andhra Pradesh, 521344, India",OpenStreetMap Nominatim,prototype_unverified
+Kamalapuram APMC,YSR Kadapa,14.5962938,78.6704194,town_approximation,town,"Kamalapuram, Kamalapuram Mandal, YSR  Kadapa District, Andhra Pradesh, 516289, India",OpenStreetMap Nominatim,prototype_unverified
+Kanchili APMC,Srikakulam,18.9767019,84.5789578,town_approximation,village,"Kanchili, Kanchili Mandal, Srikakulam  District, Andhra Pradesh, 532290, India",OpenStreetMap Nominatim,prototype_unverified
+Kandukur APMC,Prakasam,15.213,79.9071,town_approximation,town,"Kandukur, Kandukur Mandal, Prakasam District, Andhra Pradesh, 523105, India",OpenStreetMap Nominatim,prototype_unverified
+Kavali APMC,SPSR Nellore,14.9135846,79.9926902,town_approximation,town,"Kavali, Kavali Mandal, Sri Potti Sri Ramulu Nellore District, Andhra Pradesh, 524201, India",OpenStreetMap Nominatim,prototype_unverified
+Kothavalasa APMC,Vijayanagaram,17.8958429,83.1837095,town_approximation,town,"Kothavalasa, Kothavalasa Mandal, Vizianagaram District, Andhra Pradesh, 535183, India",OpenStreetMap Nominatim,prototype_unverified
+Kovur APMC,SPSR Nellore,14.5036085,79.9868404,town_approximation,village,"Kovur, Kovuru Mandal, Sri Potti Sri Ramulu Nellore District, Andhra Pradesh, 524137, India",OpenStreetMap Nominatim,prototype_unverified
+Kovvur APMC,East Godavari,17.0176736,81.731434,town_approximation,town,"Kovvur, Kovvur Mandal, East Godavari District, Andhra Pradesh, 534350, India",OpenStreetMap Nominatim,prototype_unverified
+Kuchinapudi APMC,Bapatla,15.9621623,80.7488726,town_approximation,village,"Kuchinapudi, Nizampatnam Mandal, Bapatla District, Andhra Pradesh, 522262, India",OpenStreetMap Nominatim,prototype_unverified
+Machilipatnam APMC,Krishna,16.1817369,81.1348181,town_approximation,city,"Machilipatnam, Machilipatnam Mandal, Krishna District, Andhra Pradesh, 521001, India",OpenStreetMap Nominatim,prototype_unverified
+Mydukur APMC,YSR Kadapa,14.729703,78.7319934,town_approximation,town,"S.Mydukur, S.Mydukur Mandal, YSR  Kadapa District, Andhra Pradesh, 516172, India",OpenStreetMap Nominatim,prototype_unverified
+Mylavaram APMC,NTR,16.7612039,80.6418168,town_approximation,town,"Mylavaram, Mylavaram Mandal, NTR District, Andhra Pradesh, India",OpenStreetMap Nominatim,prototype_unverified
+Narasaraopet APMC,Palnadu,16.2389242,80.0472879,town_approximation,town,"Narasaraopeta, Narasaraopet Mandal, Palnadu District, Andhra Pradesh, 522601, India",OpenStreetMap Nominatim,prototype_unverified
+Palakonda APMC,Parvathipuram Manyam,18.6036798,83.7559931,town_approximation,town,"Palakonda, Palakonda Mandal, Parvathipuram Manyam District, Andhra Pradesh, 532440, India",OpenStreetMap Nominatim,prototype_unverified
+Pamarru APMC,Krishna,16.3226443,80.9605914,town_approximation,village,"Pamarru, Pamarru Mandal, Krishna District, Andhra Pradesh, 521157, India",OpenStreetMap Nominatim,prototype_unverified
+Pathapatnam APMC,Srikakulam,18.7487284,84.0888676,town_approximation,town,"Pathapatnam, Pathapatnam Mandal, Srikakulam  District, Andhra Pradesh, 532213, India",OpenStreetMap Nominatim,prototype_unverified
+Pedana APMC,Krishna,16.2608449,81.1522283,town_approximation,town,"Pedana, Pedana Mandal, Krishna District, Andhra Pradesh, 521366, India",OpenStreetMap Nominatim,prototype_unverified
+Peddapuram APMC,Kakinada,17.0756736,82.1433164,town_approximation,town,"Peddapuram, Peddapuram Mandal, Kakinada District, Andhra Pradesh, 533437, India",OpenStreetMap Nominatim,prototype_unverified
+Pendurthi APMC,Visakhapatnam,17.821358,83.206582,town_approximation,town,"Pendurthi, Pendurthi Mandal, Visakhapatnam District, Andhra Pradesh, 531173, India",OpenStreetMap Nominatim,prototype_unverified
+Penugonda APMC,West Godavari,16.6539593,81.744602,town_approximation,village,"Penugonda, Penugonda Mandal, West Godavari District, Andhra Pradesh, 534320, India",OpenStreetMap Nominatim,prototype_unverified
+Pithapuram APMC,Kakinada,17.1133426,82.2543331,town_approximation,town,"Pithapuram, Pithapuram Mandal, Kakinada District, Andhra Pradesh, 533450, India",OpenStreetMap Nominatim,prototype_unverified
+Polavaram APMC,Eluru,17.2467444,81.643912,town_approximation,village,"Polavaram, Polavaram Mandal, Eluru District, Andhra Pradesh, 534315, India",OpenStreetMap Nominatim,prototype_unverified
+Prattipadu APMC,Kakinada,17.1590214,82.2674398,town_approximation,village,"Bhogapuram Prattipadu, Pithapuram Mandal, Kakinada District, Andhra Pradesh, 533445, India",OpenStreetMap Nominatim,prototype_unverified
+Proddatur APMC,YSR Kadapa,14.7555953,78.5501531,town_approximation,town,"Proddatur, Proddatur Mandal, YSR  Kadapa District, Andhra Pradesh, 516360, India",OpenStreetMap Nominatim,prototype_unverified
+Rajahmundry APMC,East Godavari,17.0050454,81.7804732,town_approximation,city,"Rajamahendravaram, Rajamahendravaram Urban Mandal, East Godavari District, Andhra Pradesh, 533101, India",OpenStreetMap Nominatim,prototype_unverified
+Rompicherla APMC,Palnadu,16.2104931,79.9091632,town_approximation,village,"Rompicherla, Rompicherla Mandal, Palnadu District, Andhra Pradesh, 522617, India",OpenStreetMap Nominatim,prototype_unverified
+Sattenapalli APMC,Palnadu,16.3925393,80.1489341,town_approximation,town,"Sattenapalle, Sattenapalle Mandal, Palnadu District, Andhra Pradesh, 522403, India",OpenStreetMap Nominatim,prototype_unverified
+Srikakulam APMC,Srikakulam,18.2949307,83.8938844,town_approximation,city,"Srikakulam, Srikakulam Mandal, Srikakulam  District, Andhra Pradesh, 532001, India",OpenStreetMap Nominatim,prototype_unverified
+Tanuku APMC,West Godavari,16.7529179,81.6760463,town_approximation,town,"Tanuku, Tanuku Mandal, West Godavari District, Andhra Pradesh, 534211, India",OpenStreetMap Nominatim,prototype_unverified
+Undi APMC,West Godavari,16.5856693,81.4577972,town_approximation,village,"Undi, Undi Mandal, West Godavari District, Andhra Pradesh, 534199, India",OpenStreetMap Nominatim,prototype_unverified
+Vinukonda APMC,Palnadu,16.0522252,79.7421271,town_approximation,town,"Vinukonda, Vinukonda Mandal, Palnadu District, Andhra Pradesh, 522647, India",OpenStreetMap Nominatim,prototype_unverified
